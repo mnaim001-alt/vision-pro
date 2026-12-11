@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@import "@fontsource/vazirmatn/400.css";
+@import "@fontsource/vazirmatn/500.css";
+@import "@fontsource/vazirmatn/600.css";
+@import "@fontsource/vazirmatn/700.css";
+@import "@fontsource/vazirmatn/800.css";
+
+@theme {
+  --font-sans: "Vazirmatn", "DejaVu Sans", "FreeSerif", sans-serif;
+  --font-mono: "DejaVu Sans Mono", ui-monospace, monospace;
+  --color-paper: #f3efe6;
+  --color-paper-2: #e6e0d4;
+  --color-foam: #f7f4ee;
+  --color-ink: #161814;
+  --color-ink-soft: #3a3d36;
+  --color-muted: #5e625a;
+  --color-line: #d2cbbd;
+  --color-copper: #b85a32;
+  --color-copper-deep: #7d3818;
+  --color-night: #121410;
+  --color-night-2: #1c1f1a;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.25rem;
+  }
+
+  ::selection {
+    background: var(--color-copper-deep);
+    color: var(--color-paper);
+  }
+
+  input[type="range"] {
+    accent-color: var(--color-copper-deep);
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  section {
+    break-inside: avoid;
+  }
+}

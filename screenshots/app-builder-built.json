@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "کاتالوگ عینک انسداد بینایی",
+      "hasCanvas": false,
+      "bodyTextLen": 9016,
+      "bodyTextHash": "d16f4a1e153f3d6ccb77b24676cb351abb8446461ccd8275bd10285cc98e9b54",
+      "bodyTextPrefix": "عینک انسداد بینایی ثبت اختراع شده دانلود PDF مسئله اختراع نمونه ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "کاتالوگ عینک انسداد بینایی",
+      "hasCanvas": false,
+      "bodyTextLen": 9055,
+      "bodyTextHash": "822f382da510d0c7e6b7a6e94461a201cdc1e6b81cafb040db16d554c507e10e",
+      "bodyTextPrefix": "عینک انسداد بینایی ثبت اختراع شده دانلود PDF مسئله اختراع نمونه ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
